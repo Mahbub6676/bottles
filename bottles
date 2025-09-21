@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacityLiters": 0.5,
+    "material": "Plastic",
+    "priceUSD": 1.2,
+    "weightGrams": 20,
+    "lifespanYears": 0.1,
+    "supportsHot": false,
+    "supportsCold": true,
+    "imageUrl": "https://via.placeholder.com/150?text=Aquafina"
+  },
+  {
+    "id": 2,
+    "brand": "Evian",
+    "capacityLiters": 1,
+    "material": "Plastic",
+    "priceUSD": 2.5,
+    "weightGrams": 30,
+    "lifespanYears": 0.1,
+    "supportsHot": false,
+    "supportsCold": true,
+    "imageUrl": "https://via.placeholder.com/150?text=Evian"
+  },
+  {
+    "id": 3,
+    "brand": "Hydro Flask",
+    "capacityLiters": 0.75,
+    "material": "Stainless Steel",
+    "priceUSD": 34.95,
+    "weightGrams": 350,
+    "lifespanYears": 10,
+    "supportsHot": true,
+    "supportsCold": true,
+    "imageUrl": "https://via.placeholder.com/150?text=Hydro+Flask"
+  },
+  {
+    "id": 4,
+    "brand": "Nalgene",
+    "capacityLiters": 1,
+    "material": "BPA-Free Plastic",
+    "priceUSD": 12.99,
+    "weightGrams": 180,
+    "lifespanYears": 5,
+    "supportsHot": false,
+    "supportsCold": true,
+    "imageUrl": "https://via.placeholder.com/150?text=Nalgene"
+  },
+  {
+    "id": 5,
+    "brand": "S'well",
+    "capacityLiters": 0.6,
+    "material": "Insulated Stainless Steel",
+    "priceUSD": 25,
+    "weightGrams": 300,
+    "lifespanYears": 8,
+    "supportsHot": true,
+    "supportsCold": true,
+    "imageUrl": "https://via.placeholder.com/150?text=Swell"
+  }
+]
